@@ -21,7 +21,7 @@
   "dependencies": {
     "@electric-sql/pglite": "^0.6.1",
     "apexcharts": "^8.10.0",
-    "concurrently": "^10.0.7",
+    "concurrently": "^10.1.0",
     "cors": "^2.8.5",
     "dotenv": "^18.0.10",
     "express": "^5.1.0",
